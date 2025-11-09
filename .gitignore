@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env/
+
+# Build and packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+
+# Logs & dumps
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
+.streamlit/**/secrets.toml
+.streamlit/*.yaml
+
+# IDE
+.vscode/
+.idea/
+
+
